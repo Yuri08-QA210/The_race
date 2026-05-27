@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: the-babel-protocol
+    runtime: docker
+    plan: free
+    dockerfilePath: ./Dockerfile
